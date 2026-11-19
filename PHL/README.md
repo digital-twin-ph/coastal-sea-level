@@ -6,7 +6,7 @@ PSMSL computes a trend for four of them (Cebu, Legaspi, Davao, Jolo). It compute
 for San Jose (1988–2024, 70% complete), for a reason its table does not state. UHSLC holds nine of the stations; its hourly record at Manila
 starts in 1984.
 
-The 15 gauges that start in 2011 belong to the national network's newer stations. At 15 years they are too short for a
+The 15 gauges that start in 2009–2011 belong to the national network's newer stations. At 15 years they are too short for a
 long-term trend.
 
 ## What the records can and cannot show
