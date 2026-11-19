@@ -1,0 +1,36 @@
+psmsl_id,name,psmsl_list,latitude,longitude,first_year,last_year,span_years,completeness_pct,psmsl_qc_flag,psmsl_trend_mm_per_yr,psmsl_trend_uncertainty_mm_per_yr,psmsl_trend_first_year,psmsl_trend_last_year,uhslc_fast_delivery,uhslc_research_quality,nearest_gnss,nearest_gnss_km,gnss_up_mm_per_yr,gnss_up_uncertainty_mm_per_yr,gnss_years,psmsl_page
+145,"MANILA, S. HARBOR",rlr,14.583,120.967,1901,2024,124,85,yes,,,,,370,370,PTGG00PHL,9.6,1.32,1.01,5.77,https://psmsl.org/data/obtaining/stations/145.php
+394,CEBU,rlr,10.300,123.917,1935,2024,90,80,,2.14,0.57,1948,2024,,379,,,,,,https://psmsl.org/data/obtaining/stations/394.php
+522,"LEGASPI, ALBAY",rlr,13.150,123.750,1947,2024,78,94,,5.93,0.43,1949,2024,371,371,,,,,,https://psmsl.org/data/obtaining/stations/522.php
+537,"DAVAO, DAVAO GULF",rlr,7.083,125.633,1948,2024,77,81,,1.90,0.79,1949,2024,372,372,,,,,,https://psmsl.org/data/obtaining/stations/537.php
+548,"SAN FERNANDO, LA UNION",rlr,16.617,120.300,1948,2024,77,9,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/548.php
+664,"TACLOBAN, LEYTE",rlr,11.250,125.000,1951,2025,75,35,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/664.php
+260,"JOLO, SULU",rlr,6.067,121.000,1947,1996,50,85,,-0.58,0.71,1948,1994,,373,,,,,,https://psmsl.org/data/obtaining/stations/260.php
+1705,PORT IRENE,rlr,18.383,122.100,1987,2025,39,59,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/1705.php
+1708,SURIGAO,rlr,9.783,125.500,1987,2025,39,68,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/1708.php
+1711,SAN JOSE,rlr,12.333,121.083,1988,2024,37,70,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/1711.php
+207,"PUERTO PRINCESA, PALAWAN",rlr,9.750,118.733,1990,2025,36,67,,,,,,,380,,,,,,https://psmsl.org/data/obtaining/stations/207.php
+2035,REAL QUEZON,rlr,14.667,121.600,2009,2024,16,88,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/2035.php
+2150,"VIRAC, CATANDUANES",rlr,13.583,124.233,2011,2025,15,73,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/2150.php
+2151,"PULUPANDAN, NEGROS OCCIDENTAL",rlr,10.517,122.800,2011,2025,15,73,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/2151.php
+2152,PAGADIAN CITY,rlr,7.817,123.433,2011,2025,15,96,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/2152.php
+2153,"MAKAR, GENERAL SANTOS CITY",rlr,6.100,125.150,2011,2025,15,86,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/2153.php
+2154,"MACABALAN PORT, CAGAYAN DE ORO",rlr,8.500,124.667,2011,2025,15,92,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/2154.php
+2155,"BALINTANG, QUEZON, PALAWAN",rlr,9.350,118.133,2011,2025,15,38,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/2155.php
+2156,"MATI, DAVAO ORIENTAL",rlr,6.950,126.217,2011,2025,15,77,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/2156.php
+2157,"BALANACAN, MARINDUQUE",rlr,13.533,121.867,2011,2025,15,91,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/2157.php
+2158,"TANDAG, SURIGAO DEL SUR",rlr,9.083,126.200,2011,2025,15,92,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/2158.php
+2172,CATICLAN MALAY AKLAN,rlr,11.950,121.933,2011,2025,15,88,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/2172.php
+2173,CURRIMAO ILOCOS NORTE,rlr,17.983,120.483,2011,2025,15,92,,,,,,654,654,,,,,,https://psmsl.org/data/obtaining/stations/2173.php
+2174,MAMBAJAO CAMGUIN,rlr,9.250,124.733,2011,2025,15,95,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/2174.php
+2175,ZAMBOANGA CITY,rlr,6.917,122.067,2011,2025,15,91,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/2175.php
+2176,SUBIC ZAMBALES,rlr,14.767,120.250,2011,2021,11,98,,,,,,382,382,,,,,,https://psmsl.org/data/obtaining/stations/2176.php
+2355,"LUBANG, OCCIDENTAL MINDORO",metric,13.817,120.200,2017,2025,9,99,,,,,,655,655,,,,,,https://psmsl.org/data/obtaining/stations/2355.php
+151,"ILOILO, PANAY",metric,10.700,122.567,1903,1909,7,79,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/151.php
+187,"PORT USON, BUSUANGA ISLAND",metric,12.017,120.200,1912,1916,5,65,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/187.php
+191,"ARACELI, DUMARIN ISLAND",metric,10.583,119.983,1913,1915,3,75,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/191.php
+243,"ZAMBOANGA, MINDANAO",metric,6.900,122.067,1922,1924,3,50,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/243.php
+200,"PORT SAN MIGUEL, TIKAO",metric,12.667,123.583,1914,1915,2,83,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/200.php
+296,"BATUAN BAY, TIKAO",metric,12.417,123.783,1926,1927,2,50,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/296.php
+297,"BIRI ISLAND, SAMAR",metric,12.650,124.367,1926,1927,2,63,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/297.php
+1976,BALABAC,metric,7.983,117.067,1987,1987,1,67,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/1976.php
