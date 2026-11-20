@@ -1,0 +1,5 @@
+psmsl_id,name,psmsl_list,latitude,longitude,first_year,last_year,span_years,completeness_pct,psmsl_qc_flag,psmsl_trend_mm_per_yr,psmsl_trend_uncertainty_mm_per_yr,psmsl_trend_first_year,psmsl_trend_last_year,uhslc_fast_delivery,uhslc_research_quality,nearest_gnss,nearest_gnss_km,gnss_up_mm_per_yr,gnss_up_uncertainty_mm_per_yr,gnss_years,psmsl_page
+1673,PORT LOUIS II,rlr,-20.150,57.500,1986,2025,40,94,,4.33,0.70,1987,2022,103,103,,,,,,https://psmsl.org/data/obtaining/stations/1673.php
+1672,RODRIGUES IS,rlr,-19.667,63.417,1986,2025,40,92,,5.67,1.00,1989,2022,105,105,,,,,,https://psmsl.org/data/obtaining/stations/1672.php
+477,PORT LOUIS,rlr,-20.150,57.500,1942,1965,24,76,,,,,,103,103,,,,,,https://psmsl.org/data/obtaining/stations/477.php
+930,GRAND PORT,rlr,-20.367,57.750,1958,1960,3,56,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/930.php

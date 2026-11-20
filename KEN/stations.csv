@@ -1,0 +1,6 @@
+psmsl_id,name,psmsl_list,latitude,longitude,first_year,last_year,span_years,completeness_pct,psmsl_qc_flag,psmsl_trend_mm_per_yr,psmsl_trend_uncertainty_mm_per_yr,psmsl_trend_first_year,psmsl_trend_last_year,uhslc_fast_delivery,uhslc_research_quality,nearest_gnss,nearest_gnss_km,gnss_up_mm_per_yr,gnss_up_uncertainty_mm_per_yr,gnss_years,psmsl_page
+370,MOMBASA,metric,-4.067,39.650,1932,1975,44,10,,,,,,101,101,,,,,,https://psmsl.org/data/obtaining/stations/370.php
+2183,MOMBASA II,rlr,-4.067,39.650,1986,2024,39,78,,,,,,101,101,,,,,,https://psmsl.org/data/obtaining/stations/2183.php
+2198,LAMU B,rlr,-2.272,40.903,1995,2024,30,95,,3.26,1.14,1996,2018,149,149,,,,,,https://psmsl.org/data/obtaining/stations/2198.php
+1872,LAMU,metric,-2.267,40.900,1995,2003,9,92,,,,,,149,149,,,,,,https://psmsl.org/data/obtaining/stations/1872.php
+1985,LAMU A,metric,-2.267,40.900,1989,1989,1,100,,,,,,149,149,,,,,,https://psmsl.org/data/obtaining/stations/1985.php

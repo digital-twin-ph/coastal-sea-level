@@ -1,0 +1,10 @@
+psmsl_id,name,psmsl_list,latitude,longitude,first_year,last_year,span_years,completeness_pct,psmsl_qc_flag,psmsl_trend_mm_per_yr,psmsl_trend_uncertainty_mm_per_yr,psmsl_trend_first_year,psmsl_trend_last_year,uhslc_fast_delivery,uhslc_research_quality,nearest_gnss,nearest_gnss_km,gnss_up_mm_per_yr,gnss_up_uncertainty_mm_per_yr,gnss_years,psmsl_page
+986,MAPUTO,rlr,-25.967,32.567,1961,2001,41,40,,,,,,,190,,,,,,https://psmsl.org/data/obtaining/stations/986.php
+1298,PEMBA,metric,-12.967,40.483,1971,2000,30,18,,,,,,192,192,,,,,,https://psmsl.org/data/obtaining/stations/1298.php
+1398,NACALA,metric,-14.467,40.683,1975,1999,25,12,,,,,,,193,,,,,,https://psmsl.org/data/obtaining/stations/1398.php
+1888,BEIRA,metric,-19.817,34.833,1996,2000,5,67,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/1888.php
+1054,MOZAMBIQUE ISLAND,rlr,-15.033,40.733,1963,1967,5,78,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/1054.php
+2227,PEMBA II,metric,-12.967,40.484,2007,2009,3,78,,,,,,192,192,,,,,,https://psmsl.org/data/obtaining/stations/2227.php
+1986,ANTONIO ENES,metric,-16.233,39.967,1967,1967,1,25,,,,,,,191,,,,,,https://psmsl.org/data/obtaining/stations/1986.php
+2226,IMHAMBANE II,metric,-23.867,35.377,2013,2013,1,67,,,,,,900,900,,,,,,https://psmsl.org/data/obtaining/stations/2226.php
+1997,INHAMBANE,metric,-23.867,35.383,1995,1995,1,42,,,,,,900,900,,,,,,https://psmsl.org/data/obtaining/stations/1997.php

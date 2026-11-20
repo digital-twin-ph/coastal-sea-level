@@ -1,0 +1,61 @@
+{
+ "country": "Mauritius",
+ "iso3": "MUS",
+ "holds": "an index of tide gauges; no sea level records are copied here",
+ "sources": {
+  "stations": {
+   "what": "station IDs, names, lists (RLR or metric), coordinates, spans, completeness and QC flags",
+   "from": "PSMSL's station lists, read as web pages",
+   "urls": [
+    "https://psmsl.org/data/obtaining/index.php",
+    "https://psmsl.org/data/obtaining/metric.php"
+   ],
+   "psmsl_extracted_from_database": "2026-10-19",
+   "read": "2026-11-19 (station lists); station pages 2026-11-20"
+  },
+  "trends": {
+   "what": "psmsl_trend_* columns, as PSMSL computes them: linear trend with annual and semi-annual cycles, noise modelled as Generalized Gauss-Markov, so the uncertainty allows for autocorrelation; RLR only, 30 years or more, 70% of annual means present, flagged data treated as missing",
+   "file": "trends_longest.csv",
+   "url": "https://psmsl.org/products/trends/trends_longest.csv",
+   "bytes": 76522,
+   "sha256": "01aedc0d8704246777deb1e3eaa13ade06a16cdebaeabef6ffa996ecbb09b949",
+   "retrieved": "2026-11-19",
+   "method": "https://psmsl.org/products/trends/methods.php",
+   "caveat": "PSMSL: no correction for vertical land movement; not for planning or policy"
+  },
+  "uhslc": {
+   "what": "uhslc_fast_delivery and uhslc_research_quality station numbers",
+   "from": "the links on each station's PSMSL page (\"Fast Delivery Data from UHSLC station N\", \"Research Quality Data from UHSLC station N\")",
+   "read": "2026-11-19 (station lists); station pages 2026-11-20"
+  },
+  "land_movement": {
+   "what": "nearest_gnss and gnss_* columns: SONEL's ULR7a vertical velocity at the nearest GNSS station within 15 km of the gauge",
+   "file": "ulr7_vertical_velocities.txt",
+   "url": "https://www.sonel.org/IMG/txt/ulr7_vertical_velocities.txt",
+   "bytes": 46012,
+   "sha256": "f74a790f6e5a6a481149c5b00fc865fd3ed1f55e805c44ade068f9d5fb2b9046",
+   "retrieved": "2026-11-19",
+   "licence": "CC BY 4.0",
+   "distance": "great-circle distance from PSMSL's gauge coordinates to SONEL's GNSS coordinates",
+   "not_used": "ULR20, SONEL's newer solution (2000-2025, 1,011 stations), shows no licence on its page"
+  }
+ },
+ "licence": {
+  "psmsl": "none stated; a citation is asked for",
+  "uhslc": "none stated; the site's footer says All Rights Reserved",
+  "sonel_ulr7a": "CC BY 4.0",
+  "decision": "An index only, by the practitioner's decision of 2026-11-19: no record from PSMSL or UHSLC is copied here; the index states facts about each station and PSMSL's computed trend, with citations"
+ },
+ "counts": {
+  "stations": 4,
+  "rlr": 4,
+  "metric": 0,
+  "with_a_psmsl_trend": 2,
+  "held_by_uhslc": 3,
+  "with_gnss_within_15_km": 0
+ },
+ "reviewed": {
+  "last": "2026-11-20",
+  "next_due": "2027-05-20"
+ }
+}

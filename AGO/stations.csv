@@ -1,0 +1,4 @@
+psmsl_id,name,psmsl_list,latitude,longitude,first_year,last_year,span_years,completeness_pct,psmsl_qc_flag,psmsl_trend_mm_per_yr,psmsl_trend_uncertainty_mm_per_yr,psmsl_trend_first_year,psmsl_trend_last_year,uhslc_fast_delivery,uhslc_research_quality,nearest_gnss,nearest_gnss_km,gnss_up_mm_per_yr,gnss_up_uncertainty_mm_per_yr,gnss_years,psmsl_page
+1314,LOBITO,metric,-12.333,13.567,1971,1975,5,78,,,,,,,237,,,,,,https://psmsl.org/data/obtaining/stations/1314.php
+1315,MOCAMEDES,metric,-15.200,12.150,1971,1975,5,75,,,,,,,238,,,,,,https://psmsl.org/data/obtaining/stations/1315.php
+1342,LUANDA,metric,-8.783,13.233,1972,1975,4,85,,,,,,,236,,,,,,https://psmsl.org/data/obtaining/stations/1342.php

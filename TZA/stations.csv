@@ -1,0 +1,5 @@
+psmsl_id,name,psmsl_list,latitude,longitude,first_year,last_year,span_years,completeness_pct,psmsl_qc_flag,psmsl_trend_mm_per_yr,psmsl_trend_uncertainty_mm_per_yr,psmsl_trend_first_year,psmsl_trend_last_year,uhslc_fast_delivery,uhslc_research_quality,nearest_gnss,nearest_gnss_km,gnss_up_mm_per_yr,gnss_up_uncertainty_mm_per_yr,gnss_years,psmsl_page
+1600,ZANZIBAR,rlr,-6.150,39.183,1984,2022,39,96,,2.17,0.94,1985,2018,151,151,,,,,,https://psmsl.org/data/obtaining/stations/1600.php
+805,MTWARA,metric,-10.283,40.183,1956,1962,7,63,,,,,,922,,MTVE00TZA,3.2,-0.30,0.22,6.32,https://psmsl.org/data/obtaining/stations/805.php
+1694,DAR ES SALAAM,metric,-6.817,39.283,1986,1990,5,67,,,,,,,102,,,,,,https://psmsl.org/data/obtaining/stations/1694.php
+1024,TANGA,metric,-5.067,39.100,1962,1966,5,87,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/1024.php

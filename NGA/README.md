@@ -14,9 +14,10 @@ after 1996 at PSMSL, and none is both 30 years long and 70% complete**, so PSMSL
 
 ## What the records can and cannot show
 
-- **UHSLC holds more of Lagos than PSMSL does.** Its fast-delivery record (233) runs from August 1992 to April 2009,
-  thirteen years past PSMSL's last. Fast delivery has only basic checks. Its research-quality records are 233a
-  (1961–1970) and 233c (1992–1996). The letters are UHSLC's, for separate records at one station.
+- **UHSLC holds more of Lagos than PSMSL does.** PSMSL links both Lagos gauges to UHSLC station 233. Its
+  fast-delivery record runs from August 1992 to April 2009, thirteen years past PSMSL's last; fast delivery has only
+  basic checks. Its research-quality records are 233a (1961–1970) and 233c (1992–1996), UHSLC's letters for separate
+  records at one station.
 - **No observed trend is possible from these records.** Forcados, the one RLR gauge, is 18% complete over 1934–1975.
   Bonny is the most complete (68%) but metric, which PSMSL says is never for trends.
 - **Nothing measures the land's movement at a gauge.** SONEL's ULR7a solution has no GNSS station in Nigeria. PSMSL

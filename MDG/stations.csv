@@ -1,0 +1,4 @@
+psmsl_id,name,psmsl_list,latitude,longitude,first_year,last_year,span_years,completeness_pct,psmsl_qc_flag,psmsl_trend_mm_per_yr,psmsl_trend_uncertainty_mm_per_yr,psmsl_trend_first_year,psmsl_trend_last_year,uhslc_fast_delivery,uhslc_research_quality,nearest_gnss,nearest_gnss_km,gnss_up_mm_per_yr,gnss_up_uncertainty_mm_per_yr,gnss_years,psmsl_page
+926,NOSY-BE,rlr,-13.400,48.283,1958,1972,15,72,,,,,,,150,,,,,,https://psmsl.org/data/obtaining/stations/926.php
+1712,NOSY-BE II,metric,-13.400,48.300,1987,1999,13,54,,,,,,,150,,,,,,https://psmsl.org/data/obtaining/stations/1712.php
+1058,TULEAR,metric,-23.383,43.667,1963,1964,2,50,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/1058.php

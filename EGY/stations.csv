@@ -1,0 +1,8 @@
+psmsl_id,name,psmsl_list,latitude,longitude,first_year,last_year,span_years,completeness_pct,psmsl_qc_flag,psmsl_trend_mm_per_yr,psmsl_trend_uncertainty_mm_per_yr,psmsl_trend_first_year,psmsl_trend_last_year,uhslc_fast_delivery,uhslc_research_quality,nearest_gnss,nearest_gnss_km,gnss_up_mm_per_yr,gnss_up_uncertainty_mm_per_yr,gnss_years,psmsl_page
+503,ALEXANDRIA,rlr,31.217,29.917,1944,2006,63,96,,1.80,0.24,1944,2006,807,807,,,,,,https://psmsl.org/data/obtaining/stations/503.php
+268,SUEZ (PORT TAUFIG),metric,29.933,32.567,1925,1986,62,32,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/268.php
+253,PORT SAID,rlr,31.250,32.300,1923,1946,24,100,yes,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/253.php
+254,KABRET,metric,30.267,32.500,1923,1941,19,79,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/254.php
+2088,ALEXANDRIA II,metric,31.211,29.924,2009,2015,7,76,,,,,,807,807,,,,,,https://psmsl.org/data/obtaining/stations/2088.php
+423,DEVERSOIR,metric,30.417,32.350,1937,1941,5,100,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/423.php
+422,GENEFFE,metric,30.167,32.567,1937,1941,5,100,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/422.php

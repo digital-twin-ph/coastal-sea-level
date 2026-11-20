@@ -1,0 +1,6 @@
+psmsl_id,name,psmsl_list,latitude,longitude,first_year,last_year,span_years,completeness_pct,psmsl_qc_flag,psmsl_trend_mm_per_yr,psmsl_trend_uncertainty_mm_per_yr,psmsl_trend_first_year,psmsl_trend_last_year,uhslc_fast_delivery,uhslc_research_quality,nearest_gnss,nearest_gnss_km,gnss_up_mm_per_yr,gnss_up_uncertainty_mm_per_yr,gnss_years,psmsl_page
+1914,PALMEIRA,rlr,16.750,-22.983,2000,2024,25,91,,,,,,235,235,CPVG00CPV,5.5,-1.52,0.62,6.99,https://psmsl.org/data/obtaining/stations/1914.php
+1769,PORTO GRANDE (ST. VINCENT) 2,rlr,16.883,-25.000,1990,1995,6,63,,,,,,,216,,,,,,https://psmsl.org/data/obtaining/stations/1769.php
+536,PORTO GRANDE (ST. VINCENT),metric,16.867,-24.983,1947,1950,4,100,,,,,,,216,,,,,,https://psmsl.org/data/obtaining/stations/536.php
+1865,PRAIA B,metric,14.908,-23.508,1994,1996,3,28,,,,,,,222,,,,,,https://psmsl.org/data/obtaining/stations/1865.php
+1626,PRAIA A,metric,14.917,-23.500,1984,1985,2,79,,,,,,,222,,,,,,https://psmsl.org/data/obtaining/stations/1626.php

@@ -56,6 +56,34 @@ Each country is reviewed at least every six months: a station added or ended, a 
 | --- | --- | --- |
 | 2026-11-19 | Philippines | 35 at PSMSL; 4 with a PSMSL trend; 9 at UHSLC; 1 GNSS station within 15 km of a gauge |
 | 2026-11-20 | Nigeria | 6 at PSMSL, none after 1996; no PSMSL trend; Lagos at UHSLC to 2009; no GNSS station in ULR7a |
+| 2026-11-20 | Angola | 3 at PSMSL (0 RLR, 3 metric); 0 with a PSMSL trend; latest year 1975 |
+| 2026-11-20 | Cabo Verde | 5 at PSMSL (2 RLR, 3 metric); 0 with a PSMSL trend; latest year 2024 |
+| 2026-11-20 | Cameroon | 1 at PSMSL (0 RLR, 1 metric); 0 with a PSMSL trend; latest year 2011 |
+| 2026-11-20 | Congo | 2 at PSMSL (1 RLR, 1 metric); 0 with a PSMSL trend; latest year 2014 |
+| 2026-11-20 | Côte d'Ivoire | 2 at PSMSL (1 RLR, 1 metric); 0 with a PSMSL trend; latest year 1988 |
+| 2026-11-20 | Djibouti | 2 at PSMSL (0 RLR, 2 metric); 0 with a PSMSL trend; latest year 2016 |
+| 2026-11-20 | Egypt | 7 at PSMSL (2 RLR, 5 metric); 1 with a PSMSL trend; latest year 2015 |
+| 2026-11-20 | Equatorial Guinea | 1 at PSMSL (0 RLR, 1 metric); 0 with a PSMSL trend; latest year 1963 |
+| 2026-11-20 | Ghana | 3 at PSMSL (2 RLR, 1 metric); 1 with a PSMSL trend; latest year 2012 |
+| 2026-11-20 | Guinea | 1 at PSMSL (0 RLR, 1 metric); 0 with a PSMSL trend; latest year 1994 |
+| 2026-11-20 | Kenya | 5 at PSMSL (2 RLR, 3 metric); 1 with a PSMSL trend; latest year 2024 |
+| 2026-11-20 | Madagascar | 3 at PSMSL (1 RLR, 2 metric); 0 with a PSMSL trend; latest year 1999 |
+| 2026-11-20 | Mauritania | 1 at PSMSL (0 RLR, 1 metric); 0 with a PSMSL trend; latest year 2015 |
+| 2026-11-20 | Mauritius | 4 at PSMSL (4 RLR, 0 metric); 2 with a PSMSL trend; latest year 2025 |
+| 2026-11-20 | Morocco | 3 at PSMSL (1 RLR, 2 metric); 0 with a PSMSL trend; latest year 1963 |
+| 2026-11-20 | Mozambique | 9 at PSMSL (2 RLR, 7 metric); 0 with a PSMSL trend; latest year 2013 |
+| 2026-11-20 | Namibia | 2 at PSMSL (2 RLR, 0 metric); 0 with a PSMSL trend; latest year 2015 |
+| 2026-11-20 | Senegal | 7 at PSMSL (2 RLR, 5 metric); 0 with a PSMSL trend; latest year 2022 |
+| 2026-11-20 | Seychelles | 5 at PSMSL (1 RLR, 4 metric); 1 with a PSMSL trend; latest year 2024 |
+| 2026-11-20 | Sierra Leone | 1 at PSMSL (0 RLR, 1 metric); 0 with a PSMSL trend; latest year 1927 |
+| 2026-11-20 | South Africa | 16 at PSMSL (13 RLR, 3 metric); 0 with a PSMSL trend; latest year 2022 |
+| 2026-11-20 | Sudan | 1 at PSMSL (1 RLR, 0 metric); 0 with a PSMSL trend; latest year 1994 |
+| 2026-11-20 | São Tomé and Príncipe | 2 at PSMSL (0 RLR, 2 metric); 0 with a PSMSL trend; latest year 2010 |
+| 2026-11-20 | Tanzania | 4 at PSMSL (1 RLR, 3 metric); 1 with a PSMSL trend; latest year 2022 |
+
+**Coastal Africa with no gauge at PSMSL** (its station lists, read 2026-11-19): Algeria, Benin, Comoros, DR Congo,
+Eritrea, Gabon, The Gambia, Guinea-Bissau, Liberia, Libya, Somalia, Togo and Tunisia. Whether their gauges are held
+elsewhere (national agencies, IOC's monitoring facility, GESLA) is not reviewed here yet.
 
 The research behind this repository, the archives' terms and twelve countries' records:
 https://github.com/digital-twin-ph/fieldwork/blob/main/docs/research/tide-gauges-2026-11-19.md

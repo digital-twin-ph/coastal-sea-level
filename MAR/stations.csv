@@ -1,0 +1,4 @@
+psmsl_id,name,psmsl_list,latitude,longitude,first_year,last_year,span_years,completeness_pct,psmsl_qc_flag,psmsl_trend_mm_per_yr,psmsl_trend_uncertainty_mm_per_yr,psmsl_trend_first_year,psmsl_trend_last_year,uhslc_fast_delivery,uhslc_research_quality,nearest_gnss,nearest_gnss_km,gnss_up_mm_per_yr,gnss_up_uncertainty_mm_per_yr,gnss_years,psmsl_page
+506,VILLA SANJURJO,rlr,35.250,-3.917,1944,1949,6,99,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/506.php
+902,CASABLANCA,metric,33.600,-7.600,1957,1959,3,61,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/902.php
+1952,SIDI IFNI,metric,29.367,-10.200,1963,1963,1,67,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/1952.php

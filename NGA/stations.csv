@@ -1,7 +1,7 @@
 psmsl_id,name,psmsl_list,latitude,longitude,first_year,last_year,span_years,completeness_pct,psmsl_qc_flag,psmsl_trend_mm_per_yr,psmsl_trend_uncertainty_mm_per_yr,psmsl_trend_first_year,psmsl_trend_last_year,uhslc_fast_delivery,uhslc_research_quality,nearest_gnss,nearest_gnss_km,gnss_up_mm_per_yr,gnss_up_uncertainty_mm_per_yr,gnss_years,psmsl_page
-451,LAGOS,metric,6.417,3.400,1940,1985,46,28,,,,,,,233a,,,,,,https://psmsl.org/data/obtaining/stations/451.php
+451,LAGOS,metric,6.417,3.400,1940,1985,46,28,,,,,,233,233,,,,,,https://psmsl.org/data/obtaining/stations/451.php
 389,FORCADOS,rlr,5.350,5.350,1934,1975,42,18,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/389.php
 1039,BONNY,metric,4.450,7.183,1963,1992,30,68,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/1039.php
 419,CALABAR,metric,4.967,8.317,1937,1964,28,10,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/419.php
-1767,LAGOS II,metric,6.417,3.417,1990,1996,7,64,,,,,,233,233c,,,,,,https://psmsl.org/data/obtaining/stations/1767.php
+1767,LAGOS II,metric,6.417,3.417,1990,1996,7,64,,,,,,233,233,,,,,,https://psmsl.org/data/obtaining/stations/1767.php
 404,PORT HARCOURT,metric,4.767,7.000,1935,1936,2,50,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/404.php

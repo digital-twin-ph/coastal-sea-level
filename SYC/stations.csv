@@ -1,0 +1,6 @@
+psmsl_id,name,psmsl_list,latitude,longitude,first_year,last_year,span_years,completeness_pct,psmsl_qc_flag,psmsl_trend_mm_per_yr,psmsl_trend_uncertainty_mm_per_yr,psmsl_trend_first_year,psmsl_trend_last_year,uhslc_fast_delivery,uhslc_research_quality,nearest_gnss,nearest_gnss_km,gnss_up_mm_per_yr,gnss_up_uncertainty_mm_per_yr,gnss_years,psmsl_page
+1846,POINT LA RUE,rlr,-4.667,55.533,1993,2024,32,96,,4.08,1.12,1993,2018,121,121 111,SEYG00SYC,1.3,-1.55,0.26,8.22,https://psmsl.org/data/obtaining/stations/1846.php
+1017,PORT VICTORIA,metric,-4.617,55.467,1962,1982,21,38,,,,,,121,121 111,SEY100SYC,6.5,0.25,0.75,15.31,https://psmsl.org/data/obtaining/stations/1017.php
+1692,PORT VICTORIA-B,metric,-4.617,55.467,1986,1992,7,88,,,,,,121,121 111,SEY100SYC,6.5,0.25,0.75,15.31,https://psmsl.org/data/obtaining/stations/1692.php
+1415,ALDABRA,metric,-9.400,46.217,1975,1977,3,64,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/1415.php
+1723,PRASLIN,metric,-4.350,55.767,1987,1989,3,42,,,,,,,106,,,,,,https://psmsl.org/data/obtaining/stations/1723.php

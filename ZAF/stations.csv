@@ -1,0 +1,17 @@
+psmsl_id,name,psmsl_list,latitude,longitude,first_year,last_year,span_years,completeness_pct,psmsl_qc_flag,psmsl_trend_mm_per_yr,psmsl_trend_uncertainty_mm_per_yr,psmsl_trend_first_year,psmsl_trend_last_year,uhslc_fast_delivery,uhslc_research_quality,nearest_gnss,nearest_gnss_km,gnss_up_mm_per_yr,gnss_up_uncertainty_mm_per_yr,gnss_years,psmsl_page
+826,SIMONS BAY,rlr,-34.188,18.440,1957,2018,62,76,yes,,,,,221,221,,,,,,https://psmsl.org/data/obtaining/stations/826.php
+284,DURBAN,rlr,-29.874,31.051,1971,2022,52,71,,,,,,181,181,DRBA00ZAF,3.7,0.77,0.34,10.52,https://psmsl.org/data/obtaining/stations/284.php
+820,PORT ELIZABETH,rlr,-33.951,25.630,1978,2022,45,80,,,,,,184,184,PLBA00ZAF,4.1,-0.02,0.25,5.08,https://psmsl.org/data/obtaining/stations/820.php
+774,HOUT BAY,metric,-34.050,18.350,1955,1977,23,55,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/774.php
+1195,CAPE TOWN (GRANGER BAY),rlr,-33.905,18.435,,,,0,yes,,,,,704,704,,,,,,https://psmsl.org/data/obtaining/stations/1195.php
+1192,EAST LONDON,rlr,-33.027,27.932,,,,0,,,,,,187,187,ELDA00ZAF,9.3,0.02,0.17,7.12,https://psmsl.org/data/obtaining/stations/1192.php
+928,HERMANUS,rlr,-34.433,19.233,,,,0,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/928.php
+950,KNYSNA,rlr,-34.049,23.046,,,,0,yes,,,,,186,186,,,,,,https://psmsl.org/data/obtaining/stations/950.php
+910,MOSSEL BAY,rlr,-34.179,22.135,,,,0,,,,,,185,185,,,,,,https://psmsl.org/data/obtaining/stations/910.php
+836,PORT NOLLOTH,rlr,-29.257,16.868,,,,0,yes,,,,,701,701,,,,,,https://psmsl.org/data/obtaining/stations/836.php
+1443,RICHARDS BAY,rlr,-28.812,32.079,,,,0,,,,,,188,188,,,,,,https://psmsl.org/data/obtaining/stations/1443.php
+889,ROBBEN ISLAND,metric,-33.783,18.367,,,,0,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/889.php
+1427,SALAMANDER,rlr,-33.067,18.000,,,,0,,,,,,703,703,,,,,,https://psmsl.org/data/obtaining/stations/1427.php
+1348,SALDANHA BAY,metric,-33.023,17.961,,,,0,,,,,,703,703,,,,,,https://psmsl.org/data/obtaining/stations/1348.php
+882,STOMPNEUS BAY,rlr,-32.717,17.983,,,,0,,,,,,,,,,,,,https://psmsl.org/data/obtaining/stations/882.php
+866,TABLE BAY HARBOUR,rlr,-33.917,18.433,,,,0,,,,,,704,704,,,,,,https://psmsl.org/data/obtaining/stations/866.php

@@ -25,13 +25,8 @@
   },
   "uhslc": {
    "what": "uhslc_fast_delivery and uhslc_research_quality station numbers",
-   "from": "UHSLC's fast delivery and research quality station tables, read as web pages",
-   "urls": [
-    "https://uhslc.soest.hawaii.edu/data/?fd",
-    "https://uhslc.soest.hawaii.edu/data/?rq"
-   ],
-   "read": "2026-11-19, the same UHSLC tables read for the Philippines",
-   "matched": "by name, position and span to the PSMSL station: UHSLC 233, Lagos, holds three records, 233a (research quality, 1961-05-24 to 1970-12-17, at 6.4167 N 3.4500 E) matched to PSMSL 451, and 233c (research quality, 1992-08-02 to 1996-10-06) and 233 (fast delivery, 1992-08-02 to 2009-04-17), both at 6.4233 N 3.4117 E, matched to PSMSL 1767 (Lagos II)"
+   "from": "the links on each station's PSMSL page (\"Fast Delivery Data from UHSLC station N\", \"Research Quality Data from UHSLC station N\")",
+   "read": "2026-11-19"
   },
   "land_movement": {
    "what": "nearest_gnss and gnss_* columns: SONEL's ULR7a vertical velocity at the nearest GNSS station within 15 km of the gauge",
@@ -42,8 +37,7 @@
    "retrieved": "2026-11-19",
    "licence": "CC BY 4.0",
    "distance": "great-circle distance from PSMSL's gauge coordinates to SONEL's GNSS coordinates",
-   "not_used": "ULR20, SONEL's newer solution (2000-2025, 1,011 stations), shows no licence on its page",
-   "found": "No GNSS station in Nigeria in SONEL ULR7a. PSMSL's station list names a GNSS station at Lagos, ULAG00NGA; it is not in the ULR7a solution, so no velocity is given."
+   "not_used": "ULR20, SONEL's newer solution (2000-2025, 1,011 stations), shows no licence on its page"
   }
  },
  "licence": {

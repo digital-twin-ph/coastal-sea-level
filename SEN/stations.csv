@@ -1,0 +1,8 @@
+psmsl_id,name,psmsl_list,latitude,longitude,first_year,last_year,span_years,completeness_pct,psmsl_qc_flag,psmsl_trend_mm_per_yr,psmsl_trend_uncertainty_mm_per_yr,psmsl_trend_first_year,psmsl_trend_last_year,uhslc_fast_delivery,uhslc_research_quality,nearest_gnss,nearest_gnss_km,gnss_up_mm_per_yr,gnss_up_uncertainty_mm_per_yr,gnss_years,psmsl_page
+1816,DAKAR 2,rlr,14.683,-17.417,1992,2022,31,79,,,,,,223,223,DAKR00SEN,4.9,-0.60,0.43,9.38,https://psmsl.org/data/obtaining/stations/1816.php
+476,DAKAR,rlr,14.633,-17.450,1942,1966,25,55,,,,,,223,223,DAKR00SEN,9.9,-0.60,0.43,9.38,https://psmsl.org/data/obtaining/stations/476.php
+1726,DAKAR D,metric,14.667,-17.433,1987,1989,3,69,,,,,,223,223,DAKR00SEN,6.1,-0.60,0.43,9.38,https://psmsl.org/data/obtaining/stations/1726.php
+932,GOREE,metric,14.667,-17.400,1958,1959,2,67,,,,,,223,223,DAKR00SEN,7.4,-0.60,0.43,9.38,https://psmsl.org/data/obtaining/stations/932.php
+1994,DAKAR A,metric,14.667,-17.433,1983,1983,1,92,,,,,,223,223,DAKR00SEN,6.1,-0.60,0.43,9.38,https://psmsl.org/data/obtaining/stations/1994.php
+1995,DAKAR B,metric,14.667,-17.433,1984,1984,1,100,,,,,,223,223,DAKR00SEN,6.1,-0.60,0.43,9.38,https://psmsl.org/data/obtaining/stations/1995.php
+1996,DAKAR C,metric,14.667,-17.433,1986,1986,1,50,,,,,,223,223,DAKR00SEN,6.1,-0.60,0.43,9.38,https://psmsl.org/data/obtaining/stations/1996.php
