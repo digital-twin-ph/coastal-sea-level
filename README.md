@@ -19,6 +19,9 @@ holds none of them. Each station links to its record at the archive, to be fetch
 
 ## The columns of stations.csv
 
+`columns.csv`, at the repository's root, is the data dictionary of every country's `stations.csv`: each column's label, unit
+and what it holds.
+
 | Column | What it is |
 | --- | --- |
 | `psmsl_id`, `name`, `psmsl_list` | PSMSL's station ID and name as it prints them, and its list: `rlr` (a fixed datum, fit for trends) or `metric` (never to be used for trends, PSMSL says) |
