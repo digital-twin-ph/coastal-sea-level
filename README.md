@@ -55,6 +55,7 @@ Each country is reviewed at least every six months: a station added or ended, a 
 | Done | Country | Stations |
 | --- | --- | --- |
 | 2026-11-19 | Philippines | 35 at PSMSL; 4 with a PSMSL trend; 9 at UHSLC; 1 GNSS station within 15 km of a gauge |
+| 2026-11-20 | Nigeria | 6 at PSMSL, none after 1996; no PSMSL trend; Lagos at UHSLC to 2009; no GNSS station in ULR7a |
 
 The research behind this repository, the archives' terms and twelve countries' records:
 https://github.com/digital-twin-ph/fieldwork/blob/main/docs/research/tide-gauges-2026-11-19.md
