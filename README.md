@@ -89,4 +89,4 @@ Eritrea, Gabon, The Gambia, Guinea-Bissau, Liberia, Libya, Somalia, Togo and Tun
 elsewhere (national agencies, IOC's monitoring facility, GESLA) is not reviewed here yet.
 
 The research behind this repository, the archives' terms and twelve countries' records:
-https://github.com/digital-twin-ph/fieldwork/blob/main/docs/research/tide-gauges-2026-11-19.md
+https://github.com/fieldwork-app/fieldwork/blob/main/docs/research/tide-gauges-2026-11-19.md
